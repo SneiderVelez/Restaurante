@@ -1,0 +1,14 @@
+C:\Users\sneider\Documents\CursoPlatzi\platzi-antigravity\Restaurante\bin\Debug\net9.0\Restaurante.exe
+C:\Users\sneider\Documents\CursoPlatzi\platzi-antigravity\Restaurante\bin\Debug\net9.0\Restaurante.deps.json
+C:\Users\sneider\Documents\CursoPlatzi\platzi-antigravity\Restaurante\bin\Debug\net9.0\Restaurante.runtimeconfig.json
+C:\Users\sneider\Documents\CursoPlatzi\platzi-antigravity\Restaurante\bin\Debug\net9.0\Restaurante.dll
+C:\Users\sneider\Documents\CursoPlatzi\platzi-antigravity\Restaurante\bin\Debug\net9.0\Restaurante.pdb
+C:\Users\sneider\Documents\CursoPlatzi\platzi-antigravity\Restaurante\obj\Debug\net9.0\Restaurante.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sneider\Documents\CursoPlatzi\platzi-antigravity\Restaurante\obj\Debug\net9.0\Restaurante.AssemblyInfoInputs.cache
+C:\Users\sneider\Documents\CursoPlatzi\platzi-antigravity\Restaurante\obj\Debug\net9.0\Restaurante.AssemblyInfo.cs
+C:\Users\sneider\Documents\CursoPlatzi\platzi-antigravity\Restaurante\obj\Debug\net9.0\Restaurante.csproj.CoreCompileInputs.cache
+C:\Users\sneider\Documents\CursoPlatzi\platzi-antigravity\Restaurante\obj\Debug\net9.0\Restaurante.dll
+C:\Users\sneider\Documents\CursoPlatzi\platzi-antigravity\Restaurante\obj\Debug\net9.0\refint\Restaurante.dll
+C:\Users\sneider\Documents\CursoPlatzi\platzi-antigravity\Restaurante\obj\Debug\net9.0\Restaurante.pdb
+C:\Users\sneider\Documents\CursoPlatzi\platzi-antigravity\Restaurante\obj\Debug\net9.0\Restaurante.genruntimeconfig.cache
+C:\Users\sneider\Documents\CursoPlatzi\platzi-antigravity\Restaurante\obj\Debug\net9.0\ref\Restaurante.dll
